@@ -1,0 +1,26 @@
+{
+  "fileName": "photonlib.json",
+  "name": "photonlib",
+  "version": "v2026.3.4",
+  "frcYear": 2026,
+  "uuid": "8e384abe-2c52-4346-8e57-515689d33a4e",
+  "mavenUrls": [
+    "https://maven.photonvision.org/repository/internal",
+    "https://maven.photonvision.org/repository/snapshots"
+  ],
+  "jsonUrl": "https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/2026.3.4/photonlib-json-2026.3.4.json",
+  "javaDependencies": [
+    {
+      "groupId": "org.photonvision",
+      "artifactId": "photonlib-java",
+      "version": "v2026.3.4"
+    },
+    {
+      "groupId": "org.photonvision",
+      "artifactId": "photontargeting-java",
+      "version": "v2026.3.4"
+    }
+  ],
+  "jniDependencies": [],
+  "cppDependencies": []
+}
